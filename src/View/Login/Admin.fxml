@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.AdminController"
+            prefWidth="1100" prefHeight="700"
+            stylesheets="@../../style/admin-style.css">
+    <top>
+        <HBox alignment="CENTER_LEFT" styleClass="admin-header">
+            <Label text="Espace Administration" styleClass="admin-title" />
+        </HBox>
+    </top>
+    <left>
+        <VBox spacing="16"
+              prefWidth="270"
+              styleClass="sidebar">
+
+            <Label text="🎓 School Manager" styleClass="sidebar-title" />
+
+            <Label text="Admin Control Center" styleClass="sidebar-subtitle" />
+            <Button text="📊  Dashboard" onAction="#afficherDashboard"
+                    prefWidth="215" prefHeight="48"
+                    styleClass="sidebar-button-active" />
+
+            <Button text="👨‍🎓  Étudiants" onAction="#afficherEtudiants"
+                    prefWidth="215" prefHeight="48"
+                    styleClass="sidebar-button" />
+
+            <Button text="👨‍🏫  Enseignants" onAction="#afficherEnseignants"
+                    prefWidth="215" prefHeight="48"
+                    styleClass="sidebar-button" />
+
+            <Button text="🏫  Classes" onAction="#afficherClasses"
+                    prefWidth="215" prefHeight="48"
+                    styleClass="sidebar-button" />
+
+            <Button text="📚  Matières" onAction="#afficherMatieres"
+                    prefWidth="215" prefHeight="48"
+                    styleClass="sidebar-button" />
+
+            <Button text="📝  Notes" onAction="#afficherNotes"
+                    prefWidth="215" prefHeight="48"
+                    styleClass="sidebar-button" />
+
+            <Button text="📅  Absences" onAction="#afficherAbsences"
+                    prefWidth="215" prefHeight="48"
+                    styleClass="sidebar-button" />
+
+            <Region VBox.vgrow="ALWAYS" />
+
+            <Region VBox.vgrow="ALWAYS" />
+
+            <Button text="🚪  Déconnexion"
+                    onAction="#seDeconnecter"
+                    prefWidth="215"
+                    prefHeight="48"
+                    styleClass="sidebar-button-logout" />
+        </VBox>
+    </left>
+    <center>
+        <VBox fx:id="contentBox"
+              spacing="18"
+              styleClass="content-box">
+
+            <Label fx:id="titreLabel"
+                   text="Dashboard"
+                   styleClass="page-title" />
+
+        </VBox>
+    </center>
+</BorderPane>

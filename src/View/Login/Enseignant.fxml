@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.EnseignantController"
+            prefWidth="1000" prefHeight="650"
+            stylesheets="@../../style/etudiant-style.css">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" styleClass="student-header">
+            <Label text="Espace Enseignant" styleClass="student-header-title" />
+        </HBox>
+    </top>
+
+    <left>
+        <VBox spacing="18"
+              prefWidth="260"
+              styleClass="student-sidebar">
+
+            <Label text="👨‍🏫 Teacher Space" styleClass="sidebar-title" />
+            <Label text="Tableau de bord enseignant" styleClass="sidebar-subtitle" />
+
+            <Button text="👤  Mon profil"
+                    onAction="#afficherProfil"
+                    prefWidth="210"
+                    prefHeight="50"
+                    styleClass="sidebar-button-active" />
+
+            <Button text="📚  Mes matières"
+                    onAction="#afficherMatieres"
+                    prefWidth="210"
+                    prefHeight="50"
+                    styleClass="sidebar-button" />
+
+            <Button text="👨‍🎓  Mes étudiants"
+                    onAction="#afficherEtudiants"
+                    prefWidth="210"
+                    prefHeight="50"
+                    styleClass="sidebar-button" />
+
+            <Button text="📅  Absences"
+                    onAction="#afficherAbsences"
+                    prefWidth="210"
+                    prefHeight="50"
+                    styleClass="sidebar-button" />
+            <Region VBox.vgrow="ALWAYS" />
+
+            <Button text="🚪  Déconnexion"
+                    onAction="#seDeconnecter"
+                    prefWidth="210"
+                    prefHeight="50"
+                    styleClass="sidebar-button-logout" />
+
+        </VBox>
+    </left>
+
+    <center>
+        <VBox fx:id="contentBox"
+              spacing="20"
+              styleClass="student-content">
+
+            <Label fx:id="titreLabel"
+                   text="Mon profil"
+                   styleClass="page-title" />
+
+        </VBox>
+    </center>
+
+</BorderPane>

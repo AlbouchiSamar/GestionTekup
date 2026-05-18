@@ -1,0 +1,201 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-background-color: linear-gradient(to bottom right, #f8fafc, #eef2ff);
+}
+
+/* HEADER */
+
+.student-header {
+    -fx-background-color: white;
+    -fx-padding: 20 30;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.12), 20, 0, 0, 5);
+}
+
+.student-header-title {
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+/* SIDEBAR */
+
+.student-sidebar {
+    -fx-background-color: linear-gradient(to bottom, #020617, #111827, #312e81);
+    -fx-padding: 30 24;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.28), 24, 0, 4, 0);
+}
+
+.sidebar-title {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.sidebar-subtitle {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 13px;
+    -fx-padding: 0 0 15 0;
+}
+
+.sidebar-button {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-text-fill: white;
+    -fx-background-radius: 18;
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 0 0 18;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: rgba(255,255,255,0.20);
+    -fx-translate-x: 4;
+}
+
+.sidebar-button-active {
+    -fx-background-color: linear-gradient(to right, #6366f1, #8b5cf6);
+    -fx-text-fill: white;
+    -fx-background-radius: 18;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 0 0 18;
+}
+
+/* CONTENT */
+
+.student-content {
+    -fx-padding: 34;
+    -fx-background-color: transparent;
+}
+
+.page-title {
+    -fx-font-size: 31px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.page-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #64748b;
+}
+
+/* CARDS */
+
+.profile-card {
+    -fx-background-color: white;
+    -fx-background-radius: 28;
+    -fx-padding: 28;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.14), 24, 0, 0, 7);
+}
+
+.info-card {
+    -fx-background-color: white;
+    -fx-background-radius: 24;
+    -fx-padding: 22;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.12), 18, 0, 0, 5);
+}
+
+.stat-card-blue {
+    -fx-background-color: linear-gradient(to bottom right, #6366f1, #312e81);
+    -fx-background-radius: 28;
+    -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.28), 24, 0, 0, 8);
+}
+
+.stat-card-green {
+    -fx-background-color: linear-gradient(to bottom right, #16a34a, #065f46);
+    -fx-background-radius: 28;
+    -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.28), 24, 0, 0, 8);
+}
+
+.stat-card-orange {
+    -fx-background-color: linear-gradient(to bottom right, #f97316, #7c2d12);
+    -fx-background-radius: 28;
+    -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.28), 24, 0, 0, 8);
+}
+
+.card-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.card-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #475569;
+}
+
+.stat-title {
+    -fx-font-size: 15px;
+    -fx-text-fill: rgba(255,255,255,0.88);
+}
+
+.stat-number {
+    -fx-font-size: 38px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.stat-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: rgba(255,255,255,0.82);
+}
+
+/* TABLE */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 22;
+    -fx-border-radius: 22;
+    -fx-border-color: #e2e8f0;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.13), 24, 0, 0, 7);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to right, #eef2ff, #f8fafc);
+    -fx-background-radius: 22 22 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 12;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #334155;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #f1f5f9 transparent;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #eef2ff;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #c7d2fe;
+}
+.sidebar-button-logout {
+    -fx-background-color: rgba(239,68,68,0.18);
+    -fx-text-fill: white;
+    -fx-background-radius: 18;
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 0 0 18;
+    -fx-border-color: rgba(239,68,68,0.35);
+    -fx-border-radius: 18;
+}
+
+.sidebar-button-logout:hover {
+    -fx-background-color: linear-gradient(to right, #dc2626, #ef4444);
+    -fx-translate-x: 4;
+}

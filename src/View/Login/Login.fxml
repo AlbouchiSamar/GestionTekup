@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.LoginController"
+            prefWidth="850"
+            prefHeight="520"
+            stylesheets="@../../style/login-style.css">
+
+    <left>
+        <VBox alignment="CENTER"
+              spacing="18"
+              prefWidth="360"
+              styleClass="login-left-panel">
+
+            <Label text="🎓" styleClass="login-icon" />
+
+            <Label text="Gestion School"
+                   styleClass="login-brand-title" />
+
+            <Label text="Plateforme intelligente de gestion scolaire"
+                   wrapText="true"
+                   textAlignment="CENTER"
+                   styleClass="login-brand-subtitle" />
+
+        </VBox>
+    </left>
+
+    <center>
+        <VBox alignment="CENTER"
+              spacing="18"
+              styleClass="login-form-container">
+
+            <VBox spacing="10" alignment="CENTER">
+                <Label text="Connexion"
+                       styleClass="login-title" />
+
+                <Label text="Accédez à votre espace personnel"
+                       styleClass="login-subtitle" />
+            </VBox>
+
+            <VBox spacing="14" styleClass="login-card">
+
+                <Label text="Nom d'utilisateur"
+                       styleClass="field-label" />
+
+                <TextField fx:id="usernameField"
+                           promptText="Entrer votre username"
+                           prefWidth="300"
+                           prefHeight="44"
+                           styleClass="login-field" />
+
+                <Label text="Mot de passe"
+                       styleClass="field-label" />
+
+                <PasswordField fx:id="passwordField"
+                               promptText="Entrer votre mot de passe"
+                               prefWidth="300"
+                               prefHeight="44"
+                               styleClass="login-field" />
+
+                <Button text="Se connecter"
+                        onAction="#seConnecter"
+                        prefWidth="300"
+                        prefHeight="46"
+                        styleClass="login-button" />
+
+                <Label fx:id="messageLabel"
+                       wrapText="true"
+                       styleClass="login-message" />
+
+            </VBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,90 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-background-color: linear-gradient(to bottom right, #f8fafc, #eef2ff);
+}
+
+.login-left-panel {
+    -fx-background-color: linear-gradient(to bottom, #020617, #111827, #312e81);
+    -fx-padding: 35;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.35), 26, 0, 6, 0);
+}
+
+.login-icon {
+    -fx-font-size: 60px;
+}
+
+.login-brand-title {
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.login-brand-subtitle {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 15px;
+    -fx-max-width: 260;
+}
+
+.login-form-container {
+    -fx-padding: 40;
+}
+
+.login-title {
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+}
+
+.login-subtitle {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 15px;
+}
+
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 28;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.15), 28, 0, 0, 8);
+}
+
+.field-label {
+    -fx-text-fill: #334155;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.login-field {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #cbd5e1;
+    -fx-padding: 0 14;
+    -fx-font-size: 14px;
+}
+
+.login-field:focused {
+    -fx-border-color: #6366f1;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(99,102,241,0.25), 14, 0, 0, 3);
+}
+
+.login-button {
+    -fx-background-color: linear-gradient(to right, #6366f1, #8b5cf6);
+    -fx-text-fill: white;
+    -fx-background-radius: 16;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(99,102,241,0.35), 18, 0, 0, 5);
+}
+
+.login-button:hover {
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.login-message {
+    -fx-text-fill: #dc2626;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
